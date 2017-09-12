@@ -20,6 +20,7 @@ This means you can load a previous font folder configuration in one click, in ca
 - Remove unused Fonts : To work, the addon has to create an extra vector font datablock (extra font imported) and replace it when you browse from font to font. This leads to an unused datablock at the end of the day. A simple Operator allows you to remove it quickly !
 
 
+
 Release notes:
 
 v1.1

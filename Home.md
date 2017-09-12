@@ -21,7 +21,7 @@ This means you can load a previous font folder configuration in one click, in ca
 
 - Remove unused Fonts : To work, the addon has to create an extra vector font datablock (extra font imported) and replace it when you browse from font to font. This leads to an unused datablock at the end of the day. A simple Operator allows you to remove it quickly !
 
-- Choose the default size of the Font List (number of row) in the addon preferences. If you use only a few favorite fonts, no need of a huge panel !
+- Choose the default size of the Font List (number of row) in the addon preferences. If you use only a few favorite fonts, no need for a huge panel !
 
 
 Release notes:

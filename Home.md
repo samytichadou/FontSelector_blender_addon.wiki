@@ -2,6 +2,8 @@ Font Selector is a simple addon to add font functionality to blender.
 
 It allows to dynamically visualize available fonts applied to a text object without the painful process of importing a font through filebrowser.
 
+![gif](https://media.giphy.com/media/l1J9HQARHICeXOuaY/giphy.gif)
+
 Here are Font Selector's features : 
 
 - Font Folders configuration : the addon allows you to setup several font folder on your computer through the addon user preferences. If you have uninstalled fonts on this computer, you can use them aside installed fonts, just create several font folders. You can save this configuration in an external file, in case you uninstall the addon, and want to keep track of your font folders. The external file is in a simple txt file, stored in a custom folder (by default in config folder of blender, you can change this through user preferences of the addon). 

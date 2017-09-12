@@ -21,12 +21,20 @@ This means you can load a previous font folder configuration in one click, in ca
 
 - Remove unused Fonts : To work, the addon has to create an extra vector font datablock (extra font imported) and replace it when you browse from font to font. This leads to an unused datablock at the end of the day. A simple Operator allows you to remove it quickly !
 
+- Choose the default size of the Font List (number of row) in the addon preferences. If you use only a few favorite fonts, no need of a huge panel !
 
 
 Release notes:
 
 v1.1
 
-few bugfixes
-adds recursive font search. You can now adds a font folder which contains subfolder with fonts in them (linux)
+-few bugfixes
+-adds recursive font search. You can now adds a font folder which contains subfolder with fonts in them (linux)
 
+v1.15
+
+-addition of the row number preference to let the user chose the default (and minimum) size of the Font list
+-mac bug fixed for the specific corrupted default font "NISC18030.ttf"
+-favorites bug fixed : when similar fonts have different filepath in one session, favorites external file was becoming messy
+-dupe font bug fixed : you can now have different font folders containing several times the same font file, this will not create a duplicate anymore in the list
+-Warning icon is now displayed in addon preference when you have several font folders with same folderpath

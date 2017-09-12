@@ -21,7 +21,9 @@ This means you can load a previous font folder configuration in one click, in ca
 
 
 Release notes:
+
 v1.1
+
 few bugfixes
 adds recursive font search. You can now adds a font folder which contains subfolder with fonts in them (linux)
 

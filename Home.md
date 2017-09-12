@@ -13,7 +13,7 @@ This means you can load a previous font folder configuration in one click, in ca
 
 - Favorites font system : because browsing through hundred of fonts can be painful, you can mark fonts as favorites, these favorites fonts can be easily access by turning on the favorite filter !
 
-- Export Favorites Fonts : If you have to go work somewhere else and don't want to lose your favorites fonts from blender font selector, go to export (under File in the Info Panel) and export them in a zip file !
+- Export Favorites Fonts : If you have to go work somewhere else and want to bring your favorites fonts with you, go to export (under File in the Info Panel) and export them in a zip file !
 
 - Remove unused Fonts : To work, the addon has to create an extra vector font datablock (extra font imported) and replace it when you browse from font to font. This leads to an unused datablock at the end of the day. A simple Operator allows you to remove it quickly !
 

@@ -23,6 +23,9 @@ This means you can load a previous font folder configuration in one click, in ca
 
 - Choose the default size of the Font List (number of row) in the addon preferences. If you use only a few favorite fonts, no need for a huge panel !
 
+- Origin directories and subdirectories of the font are stored, you can display them in the classic list, or toggle with the subdirectory Mode, organising the fonts by these directories !
+
+- The addon now filtered the corrupted font file out, and store their name in a file in order to not try to import them again ! You can manually add some font to filter through the addon preferences !
 
 Release notes:
 
@@ -38,3 +41,8 @@ v1.15
 - favorites bug fixed : when similar fonts have different filepath in one session, favorites external file was becoming messy
 - dupe font bug fixed : you can now have different font folders containing several times the same font file, this will not create a duplicate anymore in the list
 - Warning icon is now displayed in addon preference when you have several font folders with same folderpath
+
+v1.2
+
+- filter of the corrupted files and addition of the filtered file, storing the corrupted one to filter them out
+- subdirectories storage and organisation (subdirectory mode)

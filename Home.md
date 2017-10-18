@@ -48,3 +48,8 @@ v1.2
 
 - filter of the corrupted files and addition of the filtered file, storing the corrupted one to filter them out
 - subdirectories storage and organisation (subdirectory mode)
+
+v1.25
+
+- fix .psb font, format is now supported by the addon
+- the refresh operator now print in the console some information about its activity

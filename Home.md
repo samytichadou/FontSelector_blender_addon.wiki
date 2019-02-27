@@ -53,3 +53,16 @@ v1.25
 
 - fix .psb font, format is now supported by the addon
 - the refresh operator now print in the console some information about its activity
+
+v2.0
+
+- Blender 2.8x support
+- Multi File Addon
+- Complete rewrote of the external file system, now works in json, more reliable and fast
+- Startup Check behavior, automatic update of the Font List if changes occur in the Font Folders
+- Refreshing List is now a modal operator, doesn't freeze Blender UI anymore
+- Open GL Progress Bar to track the progress of the Refreshing of Font List
+- Change Font supports several text objects selected
+- Fake User Font Button, kind of per project favorite with advantage of regular fake user (keep data block in Blend File)
+- Export Fonts additional options (zip or folder, fake user fonts, favorites fonts, or both)
+- Support for Font Changing of Text Strips in the Video Sequence Editor

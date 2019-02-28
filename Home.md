@@ -66,3 +66,5 @@ v2.0
 - Fake User Font Button, kind of per project favorite with advantage of regular fake user (keep data block in Blend File)
 - Export Fonts additional options (zip or folder, fake user fonts, favorites fonts, or both)
 - Support for Font Changing of Text Strips in the Video Sequence Editor
+- Relink of Font if Font List has changed
+- Missing Font alert if Font no longer exists in Font List, possibility to open the Font Folder of the Font datablock if there is any

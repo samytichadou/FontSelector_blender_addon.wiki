@@ -4,9 +4,8 @@ It allows to dynamically visualize available fonts applied to a text object with
 
 ![gif](https://media.giphy.com/media/l1J9HQARHICeXOuaY/giphy.gif)
 
-[Here's a walkthrough video about it ](https://www.youtube.com/watch?v=-iKQwxodmDg&feature=youtu.be)
+[Here's an overview video about it ](https://youtu.be/EnGb2wVCDCA)
 
-[and Here's a video about v1.2 new features](https://www.youtube.com/watch?v=ZBEqTUAmDgs&feature=youtu.be)
 
 Font Selector's features :
 

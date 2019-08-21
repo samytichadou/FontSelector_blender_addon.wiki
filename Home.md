@@ -67,3 +67,15 @@ v2.0
 - Support for Font Changing of Text Strips in the Video Sequence Editor
 - Relink of Font if Font List has changed
 - Missing Font alert if Font no longer exists in Font List, possibility to open the Font Folder of the Font datablock if there is any
+
+v2.1
+
+- bugfix for non UTF-8 compliant font names
+- UI improvement
+- toggle system for cancelling operator without Escape Key, you now just have to click on the Refresh Button again. This allows user to add it to Quick Favorite menu and have it work logically
+- few more minor bugfixes
+
+v2.1.1    (bugfix release)
+
+- hotfix for UI bug when missing font
+- hotfix for updating objects in a scene with several render layers
